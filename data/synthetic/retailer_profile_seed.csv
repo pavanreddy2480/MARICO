@@ -1,0 +1,13 @@
+retailer_id,field,value,confidence,by,source_call_id,origin
+R010,notes,"Prefers a short call, orders quickly.",0.8,LLM,,SYNTHETIC_GENERATED
+R040,preferences.best_time,Picks up best before noon.,0.7,LLM,,SYNTHETIC_GENERATED
+R098,notes,Switches to English when talking about numbers.,0.6,LLM,,SYNTHETIC_GENERATED
+R089,notes,Switches to English when talking about numbers.,0.6,LLM,,SYNTHETIC_GENERATED
+R085,notes,Switches to English when talking about numbers.,0.6,LLM,,SYNTHETIC_GENERATED
+R054,notes,Asks about price before quantity.,0.7,HUMAN,,SYNTHETIC_GENERATED
+R056,notes,"Prefers a short call, orders quickly.",0.8,LLM,,SYNTHETIC_GENERATED
+R053,notes,"Prefers a short call, orders quickly.",0.8,LLM,,SYNTHETIC_GENERATED
+R018,notes,"Prefers a short call, orders quickly.",0.8,LLM,,SYNTHETIC_GENERATED
+R077,notes,Switches to English when talking about numbers.,0.6,LLM,,SYNTHETIC_GENERATED
+R070,notes,Asks about price before quantity.,0.7,LLM,,SYNTHETIC_GENERATED
+R055,notes,"Prefers a short call, orders quickly.",0.8,LLM,,SYNTHETIC_GENERATED

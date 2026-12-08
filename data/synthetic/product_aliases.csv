@@ -1,0 +1,36 @@
+alias,language,applies_to,match_value,ambiguous,verified,note,origin
+parachute,Any,BRAND,Parachute,true,false,,SYNTHETIC_HANDWRITTEN
+parashoot,Any,BRAND,Parachute,true,false,,SYNTHETIC_HANDWRITTEN
+parachoot,Any,BRAND,Parachute,true,false,,SYNTHETIC_HANDWRITTEN
+saffola,Any,BRAND,Saffola,true,false,,SYNTHETIC_HANDWRITTEN
+safola,Any,BRAND,Saffola,true,false,,SYNTHETIC_HANDWRITTEN
+saffolla,Any,BRAND,Saffola,true,false,,SYNTHETIC_HANDWRITTEN
+livon,Any,BRAND,Livon,true,false,,SYNTHETIC_HANDWRITTEN
+leevon,Any,BRAND,Livon,true,false,,SYNTHETIC_HANDWRITTEN
+set wet,Any,BRAND,Set Wet,true,false,,SYNTHETIC_HANDWRITTEN
+setwet,Any,BRAND,Set Wet,true,false,,SYNTHETIC_HANDWRITTEN
+nihar,Any,BRAND,Nihar,true,false,,SYNTHETIC_HANDWRITTEN
+nihaar,Any,BRAND,Nihar,true,false,,SYNTHETIC_HANDWRITTEN
+nariyal tel,Hindi,CATEGORY,Coconut oil,true,false,matches Parachute and Nihar,SYNTHETIC_HANDWRITTEN
+coconut oil,English,CATEGORY,Coconut oil,true,false,matches Parachute and Nihar,SYNTHETIC_HANDWRITTEN
+khane ka tel,Hindi,CATEGORY,Edible oil,true,false,edible oil; Saffola in this catalogue,SYNTHETIC_HANDWRITTEN
+gel,Any,SKU,P014,false,false,Set Wet Hair Gel,SYNTHETIC_HANDWRITTEN
+deo,Any,SKU,P015,false,false,Set Wet Deodorant,SYNTHETIC_HANDWRITTEN
+oats,Any,CATEGORY_NAME,Saffola Oats,true,false,"P009, P010, P011",SYNTHETIC_HANDWRITTEN
+chhota,Hindi,PACK,40 g|50 ml|100 g|100 ml|200 ml,true,false,pack words are ambiguous without a brand,SYNTHETIC_HANDWRITTEN
+small,Any,PACK,40 g|50 ml|100 g|100 ml|200 ml,true,false,pack words are ambiguous without a brand,SYNTHETIC_HANDWRITTEN
+bada,Hindi,PACK,1 kg|1 litre|5 litre,true,false,pack words are ambiguous without a brand,SYNTHETIC_HANDWRITTEN
+big,Any,PACK,1 kg|1 litre|5 litre,true,false,pack words are ambiguous without a brand,SYNTHETIC_HANDWRITTEN
+aadha litre,Hindi,PACK,500 ml,true,false,,SYNTHETIC_HANDWRITTEN
+half litre,Any,PACK,500 ml,true,false,,SYNTHETIC_HANDWRITTEN
+500,Any,PACK,500 ml|500 g,true,false,pack words are ambiguous without a brand,SYNTHETIC_HANDWRITTEN
+do sau,Hindi,PACK,200 ml,true,false,,SYNTHETIC_HANDWRITTEN
+200,Any,PACK,200 ml,true,false,,SYNTHETIC_HANDWRITTEN
+ek litre,Hindi,PACK,1 litre,true,false,,SYNTHETIC_HANDWRITTEN
+1 litre,Any,PACK,1 litre,true,false,,SYNTHETIC_HANDWRITTEN
+paanch litre,Hindi,PACK,5 litre,true,false,,SYNTHETIC_HANDWRITTEN
+5 litre,Any,PACK,5 litre,true,false,,SYNTHETIC_HANDWRITTEN
+ek kilo,Hindi,PACK,1 kg,true,false,,SYNTHETIC_HANDWRITTEN
+1 kg,Any,PACK,1 kg,true,false,,SYNTHETIC_HANDWRITTEN
+sachet,Any,PACK,40 g,true,false,,SYNTHETIC_HANDWRITTEN
+pouch,Any,PACK,40 g,true,false,,SYNTHETIC_HANDWRITTEN

@@ -1,0 +1,6 @@
+pipecat-ai[sarvam,webrtc,silero,runner]>=1.18
+httpx>=0.27
+openpyxl
+pyyaml
+pytest
+pytest-asyncio

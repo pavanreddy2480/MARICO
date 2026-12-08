@@ -1,0 +1,72 @@
+word,value,language,kind,verified,note,origin
+ek,1,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+do,2,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+teen,3,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+char,4,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+paanch,5,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+chhe,6,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+saat,7,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+aath,8,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+nau,9,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+das,10,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+gyarah,11,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+barah,12,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+terah,13,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+chaudah,14,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+pandrah,15,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+solah,16,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+satrah,17,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+atharah,18,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+unnis,19,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+bees,20,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+pachees,25,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+tees,30,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+chalis,40,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+pachas,50,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+sau,100,Hindi,EXACT,false,,SYNTHETIC_HANDWRITTEN
+darjan,12,Hindi,EXACT,false,one dozen,SYNTHETIC_HANDWRITTEN
+dozen,12,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+aadha darjan,6,Hindi,EXACT,false,half a dozen,SYNTHETIC_HANDWRITTEN
+dedh,1.5,Hindi,AMBIGUOUS,false,one and a half: ask what unit,SYNTHETIC_HANDWRITTEN
+dhai,2.5,Hindi,AMBIGUOUS,false,two and a half: ask what unit,SYNTHETIC_HANDWRITTEN
+one,1,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+two,2,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+three,3,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+four,4,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+five,5,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+six,6,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+seven,7,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+eight,8,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+nine,9,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+ten,10,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+eleven,11,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+twelve,12,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+thirteen,13,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+fourteen,14,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+fifteen,15,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+sixteen,16,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+seventeen,17,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+eighteen,18,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+nineteen,19,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+twenty,20,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+twenty five,25,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+thirty,30,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+forty,40,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+fifty,50,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+hundred,100,English,EXACT,false,,SYNTHETIC_HANDWRITTEN
+onru,1,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+irandu,2,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+moonru,3,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+naangu,4,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+ainthu,5,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+aaru,6,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+ezhu,7,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+ettu,8,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+onbathu,9,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+pathu,10,Tamil,EXACT,false,"Latin-script spelling, native speaker must verify",SYNTHETIC_HANDWRITTEN
+thoda aur,,Any,AMBIGUOUS,false,a bit more: ask for a number,SYNTHETIC_HANDWRITTEN
+kuch zyada,,Any,AMBIGUOUS,false,a few more: ask for a number,SYNTHETIC_HANDWRITTEN
+same as last time,,Any,AMBIGUOUS,false,can map to the last quantity only if the agent confirms it,SYNTHETIC_HANDWRITTEN
+peti,,Any,AMBIGUOUS,false,"box: no conversion in the data, ask",SYNTHETIC_HANDWRITTEN
+box,,Any,AMBIGUOUS,false,"box: no conversion in the data, ask",SYNTHETIC_HANDWRITTEN
+carton,,Any,AMBIGUOUS,false,"carton: no conversion in the data, ask",SYNTHETIC_HANDWRITTEN

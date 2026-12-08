@@ -1,0 +1,6 @@
+tag,sku_ids,kind,trial_qty,note,origin
+Saffola Gold replenishment,P006|P007,CROSS_SELL,2,,SYNTHETIC_HANDWRITTEN
+Parachute 200 ml to 500 ml trade-up,P001,UPSELL,2,from P002,SYNTHETIC_HANDWRITTEN
+Livon / Set Wet personal care cross-sell,P012|P013|P014|P015,CROSS_SELL,2,,SYNTHETIC_HANDWRITTEN
+Saffola Oats cross-sell,P009|P010|P011,CROSS_SELL,2,,SYNTHETIC_HANDWRITTEN
+No clear opportunity,,NONE,2,,SYNTHETIC_HANDWRITTEN

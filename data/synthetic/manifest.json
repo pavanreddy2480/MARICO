@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-11-20",
+  "generator_version": "1.0.0",
+  "planted_cases": {
+    "complaint_cases": [
+      "R039",
+      "R042",
+      "R043"
+    ],
+    "dnd_total": 13,
+    "due_retailers": 31,
+    "forced_due_dnd": [
+      "R027",
+      "R039",
+      "R092",
+      "R100"
+    ],
+    "promotional_consent": 16,
+    "registry_unknown": [
+      "R029",
+      "R034"
+    ]
+  },
+  "seed": 20261120,
+  "tables": {
+    "calling_policy": {
+      "rows": 1,
+      "sha256": "0ee42143f6b8e480ff61244b9ef9011ca74573b52f1ce694c46736a292b588c5"
+    },
+    "contact_consent": {
+      "rows": 116,
+      "sha256": "662cb03f4ce49cc15986428de79874ddcbed08d31499271f968d5c81efb9c446"
+    },
+    "cost_rates": {
+      "rows": 5,
+      "sha256": "05c61575cec1b8c08c7d85b13490c30292fbe2d5a23709a72bdf206e4b10036e"
+    },
+    "cross_sell_map": {
+      "rows": 5,
+      "sha256": "84cd3d04fbf4dff3d9888b4f4837edcb7efff8ece557a8fa8c25444956fe0a09"
+    },
+    "dnd_registry_cache": {
+      "rows": 98,
+      "sha256": "cbd2c26b8bbb8dc540f4efc3516d81e60484498fd57ae31716e9d5ad6ad311e2"
+    },
+    "holiday_calendar": {
+      "rows": 2,
+      "sha256": "77f18eec921c56d385ccb2387da93d24702c562ee34eb93660132c860f2f3ea6"
+    },
+    "number_words": {
+      "rows": 71,
+      "sha256": "b50f9536543d28ef70a0af8e04b490e0d953f6b0f84772a0efec61c1359a1f42"
+    },
+    "past_order_lines": {
+      "rows": 1000,
+      "sha256": "6520d1eadb0a27926034fabf4ce59efdbcc99ee9889d66a176ee3bca534bbe23"
+    },
+    "past_orders": {
+      "rows": 897,
+      "sha256": "23b3214473fbd2342d1251f8334acbd3aded55e57e01d882ee95ef4acf77d721"
+    },
+    "product_aliases": {
+      "rows": 35,
+      "sha256": "1365ddf6fab8092ff5272d66d04636f25e05388a0f98bd2b869095371239cb14"
+    },
+    "retailer_profile_seed": {
+      "rows": 12,
+      "sha256": "280c8e33953b3c454b94b77cccb8bc7391c8663da02cb7383266b7b5859c4890"
+    }
+  },
+  "workbook_sha256": "ae0c07a92988e2ae51c3e1792f7b5ed82dc6b5b965ec9ff8fab3a63274e167b7"
+}

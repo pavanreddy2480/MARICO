@@ -1,0 +1,2 @@
+policy_id,effective_from,window_start,window_end,timezone,max_attempts_per_day,max_attempts_per_week,min_gap_minutes,registry_scrub_classes,registry_max_age_days,basket_budget_factor,origin
+POL-0001,2026-11-20,09:00,21:00,Asia/Kolkata,3,6,60,PROMOTIONAL,7,1.2,SYNTHETIC_HANDWRITTEN

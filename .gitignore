@@ -1,0 +1,39 @@
+# Secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Run output: simulated days, live calls, dashboards, order files, call folders, event logs
+out/
+runs/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+~$*
+
+# Leftover git lock files that were renamed when the sandbox could not delete them
+stale-*

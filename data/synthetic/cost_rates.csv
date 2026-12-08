@@ -1,0 +1,6 @@
+item,unit,rate_inr,status,note,origin
+telephony,minute,0.8,PLACEHOLDER,replace with vendor prices once chosen,SYNTHETIC_HANDWRITTEN
+speech_to_text,minute,0.6,PLACEHOLDER,replace with vendor prices once chosen,SYNTHETIC_HANDWRITTEN
+text_to_speech,minute,0.8,PLACEHOLDER,replace with vendor prices once chosen,SYNTHETIC_HANDWRITTEN
+llm,call,0.8,PLACEHOLDER,replace with vendor prices once chosen,SYNTHETIC_HANDWRITTEN
+human_escalation,case,60.0,PLACEHOLDER,replace with vendor prices once chosen,SYNTHETIC_HANDWRITTEN
